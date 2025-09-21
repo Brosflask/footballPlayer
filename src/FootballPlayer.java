@@ -1,7 +1,7 @@
 //Class Name: FootballPlayer
 //Date Created: 11/09/25
 //Author Name: Asizem Curtis
-//Purpose: To determine if players are suitable for matches, determine lineups and position
+//Purpose: To determine if players are suitable for mmatches, determine lineups and position
 import java.util.Scanner;
 
 public class FootballPlayer {
